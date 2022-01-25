@@ -9,11 +9,12 @@
 
 **Attendees:** Edmund, Yuan, Yunge, Xiaojun, Siyuan.
 
+### Meeting Minutes
+
 Solution on track:
 1. Code and doc of "gRPC based RA-TLS" under review.
 2. "Secure logistic regression training based on TEE & HE" integrated with SGX.
    completed validation test. Document is in progress.
-
 
 ---
 
