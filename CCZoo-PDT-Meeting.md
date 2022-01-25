@@ -5,6 +5,17 @@
 **Where:** Teams Meeting
 
 ---
+## Jan 24th, 2022 
+
+**Attendees:** Edmund, Yuan, Yunge, Xiaojun, Siyuan.
+
+Solution on track:
+1. Code and doc of "gRPC based RA-TLS" under review.
+2. "Secure logistic regression training based on TEE & HE" integrated with SGX.
+   completed validation test. Document is in progress.
+
+
+---
 
 ## Jan 11th, 2022 
 
