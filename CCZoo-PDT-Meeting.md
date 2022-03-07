@@ -5,6 +5,20 @@
 **Where:** Teams Meeting
 
 ---
+## Mar 7th, 2022 
+
+### Meeting Minutes
+
+**Attendees:** All CCZoo members.
+1. New creation and introduction of CCZoo team channel.
+2. New tag0.2 released including two solutions.
+3. New designed solutions introduction should include:
+   1)Usage Scenario
+   2)Solution arch design & work flow
+   3)Key technologies
+4. Solutions included in Tag0.2 will be validated in CSP cloud instance from this week. 
+
+---
 ## Jan 24th, 2022 
 
 **Attendees:** Edmund, Yuan, Yunge, Xiaojun, Siyuan.
