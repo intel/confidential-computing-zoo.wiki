@@ -5,6 +5,18 @@
 **Where:** Teams Meeting
 
 ---
+## Mar 13, 2022 
+
+### Meeting Minutes
+
+Progress Update:
+1. Submitted PR of rats-tls to CCZoo
+2. Submitted PR of cross language of framework based on Gramine
+3. Dev & validation done - Private Set Intersection Optimization 
+4. HFL validated in Aliyun ECS  
+6. TF Serving validated in Tencent Cloud 
+
+---
 ## Mar 7th, 2022 
 
 ### Meeting Minutes
