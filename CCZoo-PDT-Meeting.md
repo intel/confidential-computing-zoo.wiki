@@ -5,6 +5,23 @@
 **Where:** Teams Meeting
 
 ---
+## Apr 6th, 2022
+### Meeting Minutes
+1. CCZoo Dashboard update
+
+- rats-t ls v1.0  merged into CCZooo
+- eHSM-KMS  v0.2.1   merged into CCZoo
+- CLF based on Gramine v0.1 merged into CCZoo dev branch
+- 3 solutions - gRPC RA-TLS/VFL/SLR Training - validated in Ali cloud & Tencent cloud
+- GitHub mainpage/readthedoc update with new designed format
+- CI/CD build basic version for main/tf-serving-cluster/gRPC-tls/HFL branch
+
+2. Redthedoc new added - Cloud Deployment, detailed configuration of each public cloud where public solutions validated.
+3. Attestion Server design and schedule discussion
+
+
+
+---
 ## Mar 13, 2022 
 
 ### Meeting Minutes
