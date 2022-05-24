@@ -5,6 +5,15 @@
 **Where:** Teams Meeting
 
 ---
+## May 16th, 2022
+### Meeting Minutes
+1. CLF v0.2 merged in dev branch.
+   Done: Design doc and source code with test case merged into dev branch. Current only supports Java with 80% implement.
+   Next Step: complete the configuration loading of clf_client; enrich document.
+2. RATS-TLS: Code done in advance, version2.0 will be early released.
+3. Attestation Server: RA depends on librats, code done, compile issues needed to be fix.
+
+---
 ## Apr 6th, 2022
 ### Meeting Minutes
 1. CCZoo Dashboard update
