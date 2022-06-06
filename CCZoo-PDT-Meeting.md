@@ -5,6 +5,16 @@
 **Where:** Teams Meeting
 
 ---
+## May 30th, 2022
+Updates:
+1. CFL v0.2 doc updated.
+2. Vertical FL merged into dev branch.
+3. HFL and TF Serving doc updated.
+Next Plan:
+1. Add introduction of SGX and TDX in the page of readthedoc.
+2. Attestation Server keeps integration and validation based on gRPC RA-TLS.
+
+---
 ## May 16th, 2022
 ### Meeting Minutes
 1. CLF v0.2 merged in dev branch.
