@@ -3,6 +3,14 @@
 **What:** Sync up with CCZoo developers/contributors on milestone/project process/issues/blocks/risks/other discussions, etc.
 
 **Where:** Teams Meeting
+---
+## Jun 13, 2022
+1. LibOS Gramine links to CCZoo.
+2. Attestation Server integrates RATS-TLS by ww26’4.
+   Attestation Server with RA-TLS enhanced gRPC integration test done.
+3. Cross languages framework based on Gramine 
+   Stress test done, finding an issue about secret prov module and quick fix with the other PR.
+   Got requirement from customer about loading local large size data/file.
 
 ---
 ## May 30th, 2022
