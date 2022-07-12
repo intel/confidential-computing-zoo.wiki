@@ -4,6 +4,26 @@
 
 **Where:** Teams Meeting
 ---
+## July 11
+
+1. PSI based SGX
+1) Gramine based python version done.
+2) Occlum based & TDX version ongoing.
+
+2. Secure Logistic Regression Training Base on TEE & HE
+1) Code and Doc ready.
+
+3. Leveled HE Logical Regression Inference
+1) Dev 90% ready. Doc ongoing
+
+4. Cross languages framework based on Gramine
+1) Under validation in customer side. Doc updates ongoing.
+  Working on scripts to support env detect.
+
+5. Rats-tls module
+1)  will work on the integration rats-tls with librats.
+
+---
 ## Jun 13, 2022
 1. LibOS Gramine links to CCZoo.
 2. Attestation Server integrates RATS-TLS by ww26’4.
