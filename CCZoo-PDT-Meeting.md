@@ -4,6 +4,16 @@
 
 **Where:** Teams Meeting
 ---
+## July 25th
+
+CCZoo Solutions Tracking
+1. PSI based SGX :  C++ version done. Will do the comparison between python and C++ version
+2. Secure Logistic Regression Training Base on TEE & HE Done.  
+3. Leveled HE Logical Regression Inference: Function 90% ready. Doc TBD
+4. Rats-tls module: Will integrate librats later.
+5. Cross languages framework based on Gramine: 
+   will fix comments in GitHub.
+---
 ## July 11
 
 1. PSI based SGX
